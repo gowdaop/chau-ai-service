@@ -23,7 +23,7 @@ class ConfigManager:
                 'language': 'en'
             },
             'groq': {
-                'api_key': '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',  # Set your Groq API key here
+                'api_key': '',  # Set your Groq API key here
                 'model': 'openai/gpt-oss-20b',
                 'max_completion_tokens': 8192,
                 'temperature': 1.0,
